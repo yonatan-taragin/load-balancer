@@ -1,0 +1,13 @@
+[project]
+name = "loadbalance"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "keras>=3.13.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.1",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.8.0",
+    "tensorflow>=2.20.0",
+]
